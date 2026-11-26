@@ -12,15 +12,6 @@ This project demonstrates core machine learning concepts and practical implement
 - **Evaluation:** Assessing models using cross-validation, confusion matrices, ROC-AUC, precision/recall, and RMSE/R² metrics.
 
 
-##  Results & Performance
-
-| Model | Accuracy / R² | Precision / RMSE | Notes |
-| :--- | :---: | :---: | :--- |
-| Baseline Model | -- | -- | Default hyperparameters |
-| Tuned Random Forest | -- | -- | Optimized via GridSearchCV |
-
-*(Update this table with your specific metrics and findings.)*
-
 ## Tech Stack
 
 - **Language:** Python 3.x
@@ -39,4 +30,5 @@ This project demonstrates core machine learning concepts and practical implement
 │   └── evaluate.py
 ├── models/             # Saved/serialized models (.joblib / .pkl)
 ├── requirements.txt    # Project dependencies
-└── README.md
+└──
+ README.md
